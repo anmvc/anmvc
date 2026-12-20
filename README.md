@@ -1,4 +1,7 @@
 ## Hi there 👋
+I'm anmvc
+I make genius software, but its mostly useles
+I do NOT work at SwiftServers even though i have a SwiftServers email
 
 <!--
 **anmvc/anmvc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
